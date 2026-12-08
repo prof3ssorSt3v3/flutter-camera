@@ -1,0 +1,44 @@
+name: cam
+description: 'A new Flutter project.'
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  camera: ^0.12.2
+
+  # provider: ^6.1.5+1
+  path_provider: ^2.1.6
+  uuid: ^4.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+# ios/Runner/Info.plist needs the following
+# <key>NSCameraUsageDescription</key>
+# <string>Explanation on why the camera access is needed.</string>
+# <key>NSMicrophoneUsageDescription</key>
+# <string>Explanation on why the microphone access is needed.</string>
+
+# in android/app/src/main/AndroidManifest.xml
+# Inside <manifest> but above <application>
+# <!-- Required for taking photos or recording video -->
+#   <uses-permission android:name="android.permission.CAMERA" />
+#   <!-- Optional: Add only if recording video with sound -->
+#   <uses-permission android:name="android.permission.RECORD_AUDIO" />
+#   <!-- Optional: Add only if accessing existing photos/videos on Android 13+ (API 33+) -->
+#   <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+#   <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+
+# Need to test this in an actual device
+
