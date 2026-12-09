@@ -4,6 +4,7 @@ import 'dart:async';
 import 'dart:io'; // File, Directory
 
 import 'package:camera/camera.dart'; // XFile
+//XFile ("Cross File") comes from the cross_file package as a platform-agnostic wrapper that works across mobile, desktop, and Flutter - camera, file_picker, image_picker packages
 import 'package:path_provider/path_provider.dart'; //folders, paths
 
 Future<void> main() async {
