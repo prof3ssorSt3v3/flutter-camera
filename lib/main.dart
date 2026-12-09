@@ -1,11 +1,10 @@
 import 'package:material_ui/material_ui.dart';
 
 import 'dart:async';
-import 'dart:io';
+import 'dart:io'; // File, Directory
 
-import 'package:camera/camera.dart';
-// import 'package:provider/provider.dart';
-import 'package:path_provider/path_provider.dart';
+import 'package:camera/camera.dart'; // XFile
+import 'package:path_provider/path_provider.dart'; //folders, paths
 
 Future<void> main() async {
   // Fetch the available cameras before initializing the app.
@@ -167,3 +166,19 @@ class _CameraScreenState extends State<CameraScreen> {
     );
   }
 }
+
+/*
+Deleting files in Flutter
+
+try {
+  final directory = await getApplicationDocumentsDirectory();
+  final file = File('${directory.path}/$fileName');
+
+  if (await file.exists()) {
+    await file.delete();
+  }
+} on FileSystemException catch (e) {
+  print('Error deleting file: $e');
+}
+
+ */
